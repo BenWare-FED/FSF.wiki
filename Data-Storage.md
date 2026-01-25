@@ -4,7 +4,7 @@ hex prefix is 0x
 
 4 bits = Nibble, 2 Nibbles = 1 Byte, 2 Bytes = 1 Word, 2 Words = 1 Double Word
 
-Big Endian reads right to left, Little Endian reads left to right
+Big Endian reads left to right, Little Endian reads right to left
 
 Signed vs. Unsigned:
 
